@@ -6,3 +6,5 @@
     - php
     - efs
     - drupal
+    - node_exporter
+    - cloudwatch_agent

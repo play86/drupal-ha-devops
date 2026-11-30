@@ -13,6 +13,9 @@ resource "aws_key_pair" "deployer" {
 }
 
 resource "aws_launch_template" "app" {
+  iam_instance_profile {
+    name = aws_iam_instance_profile.app.name
+  }
   name_prefix            = "${var.project_name}-lt-"
   image_id               = data.aws_ami.ubuntu.id
   instance_type          = var.instance_type

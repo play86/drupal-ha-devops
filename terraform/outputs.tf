@@ -29,3 +29,6 @@ output "efs_id" {
 output "bastion_ip" {
   value = aws_instance.bastion.public_ip
 }
+output "monitoring_ip" {
+  value = aws_instance.monitoring.public_ip
+}

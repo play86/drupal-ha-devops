@@ -47,3 +47,8 @@ terraform.rc
 .env
 ansible/extra_vars.json
 ansible/inventory.ini
+ansible/monitoring_vars.json
+ansible/monitoring_vars.json
+*.tfstate*
+terraform.tfvars
+ansible/inventory/monitoring.ini
